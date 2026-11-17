@@ -34,7 +34,7 @@ Because households see their usage as soon as a reading is saved, instead of wai
 - Push reminders to record a reading and alerts when unusual usage is found
 - Register and log in with email or Google; sessions expire after a set time
 - Profile, password, notification and tariff settings
-- Fingerprint login, weekly summary with tips, Nepali interface *(stretch)*
+- Fingerprint login, weekly summary with tips
 
 ## User roles
 
@@ -44,7 +44,7 @@ Because households see their usage as soon as a reading is saved, instead of wai
 
 There is a single role and no admin side. Each user can only see their own data.
 
-Bills in Meterly are **estimates**. Meterly does not connect to any electricity provider, so a bill is only as accurate as the tariff the user enters.
+Bills in Meterly are estimates. Meterly does not connect to any electricity provider, so a bill is only as accurate as the tariff the user enters.
 
 ## System architecture
 
