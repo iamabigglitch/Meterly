@@ -1,4 +1,6 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:meterly/pages/meter_details_onboarding1_page.dart';
+import 'package:meterly/pages/signup_page.dart';
 import 'package:meterly/widgets/my_textformfield_widget.dart';
 
 class LoginPage extends StatefulWidget {
@@ -15,14 +17,14 @@ class _LoginPageState extends State<LoginPage> {
   bool _hidePassword = true;
 
   @override
-  void dispose(){
-  _usernameController.dispose();
-  _passwordController.dispose();
-  super.dispose();
+  void dispose() {
+    _usernameController.dispose();
+    _passwordController.dispose();
+    super.dispose();
   }
 
   @override
-  Widget build(BuildContext context){
+  Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Color(0xFFD1E3C4),
       body: Center(
@@ -37,28 +39,22 @@ class _LoginPageState extends State<LoginPage> {
                   padding: .only(left: 8),
                   child: Text(
                     "Welcome Back",
-                   style: TextStyle(
-                     fontSize: 44,
-                     color: Colors.black,
-                   ),
+                    style: TextStyle(fontSize: 44, color: Colors.black),
                   ),
                 ),
                 Padding(
                   padding: .only(left: 8, bottom: 30),
                   child: Text(
                     "Please login to your account",
-                    style: TextStyle(
-                      fontSize: 18,
-                      color: Colors.grey[600],
-                    ),
+                    style: TextStyle(fontSize: 18, color: Colors.grey[600]),
                   ),
                 ),
                 MyTextformfieldWidget(
-                    controller: _usernameController,
-                    labelText: "Username",
-                    hintText: "Enter your Username",
-                    errorText: "Please enter your username",
-                    prefixIcon: Icons.account_circle_outlined,
+                  controller: _usernameController,
+                  labelText: "Username",
+                  hintText: "Enter your Username",
+                  errorText: "Please enter your username",
+                  prefixIcon: Icons.account_circle_outlined,
                 ),
                 SizedBox(height: 16),
                 MyTextformfieldWidget(
@@ -68,26 +64,29 @@ class _LoginPageState extends State<LoginPage> {
                   errorText: "Please enter your password",
                   prefixIcon: Icons.lock_outline,
                   isObscure: _hidePassword,
-                  suffixIcon: IconButton(onPressed: () {
-                    setState(() {
-                      _hidePassword = !_hidePassword;
-                    });
-                  },
-                   icon: Icon(
-                      _hidePassword ? Icons.visibility_outlined : Icons.visibility_off_outlined,
-                   color: Color(0xFF7A8F76),
+                  suffixIcon: IconButton(
+                    onPressed: () {
+                      setState(() {
+                        _hidePassword = !_hidePassword;
+                      });
+                    },
+                    icon: Icon(
+                      _hidePassword
+                          ? Icons.visibility_outlined
+                          : Icons.visibility_off_outlined,
+                      color: Color(0xFF7A8F76),
+                    ),
                   ),
-                ),
                 ),
 
                 Align(
                   alignment: Alignment.centerRight,
                   child: TextButton(
-                      onPressed: (){},
-                      child: Text(
-                        "Forgot Password?",
-                        style: TextStyle(fontSize: 16, color: Color(0xFF3F6B45)),
-                      ),
+                    onPressed: () {},
+                    child: Text(
+                      "Forgot Password?",
+                      style: TextStyle(fontSize: 16, color: Color(0xFF3F6B45)),
+                    ),
                   ),
                 ),
                 SizedBox(height: 16),
@@ -96,11 +95,16 @@ class _LoginPageState extends State<LoginPage> {
                 SizedBox(
                   width: double.infinity,
                   height: 55,
-                  child: ElevatedButton.icon(onPressed: (){
-                    if(_formKey.currentState!.validate()){
-                      //login logic/ go to dashboard
-                    }
-                  },
+                  child: ElevatedButton.icon(
+                    onPressed: () {
+                      if (_formKey.currentState!.validate()) {
+                        Navigator.of(context).push(
+                          MaterialPageRoute(
+                            builder: (_) => const OnboardingPage1(),
+                          ),
+                        );
+                      }
+                    },
                     icon: Icon(Icons.login),
                     label: Text("Login", style: TextStyle(fontSize: 18)),
                     style: ElevatedButton.styleFrom(
@@ -118,11 +122,11 @@ class _LoginPageState extends State<LoginPage> {
                   children: [
                     Expanded(child: Divider(color: Colors.grey)),
                     Padding(
-                        padding: .symmetric(horizontal: 12),
-                    child: Text(
-                      "or",
-                      style: TextStyle(fontSize: 18, color: Colors.grey[600]),
-                    ),
+                      padding: .symmetric(horizontal: 12),
+                      child: Text(
+                        "or",
+                        style: TextStyle(fontSize: 18, color: Colors.grey[600]),
+                      ),
                     ),
                     Expanded(child: Divider(color: Colors.grey)),
                   ],
@@ -133,9 +137,16 @@ class _LoginPageState extends State<LoginPage> {
                   width: double.infinity,
                   height: 55,
                   child: OutlinedButton.icon(
-                    onPressed: (){},
-                    // icon:
-                    label: Text("Login with Google", style: TextStyle(fontSize: 18)),
+                    onPressed: () {},
+                    icon: Image.asset(
+                      "assets/images/google-logo-removebg.png",
+                      width: 24,
+                      height: 24,
+                    ),
+                    label: Text(
+                      "Login with Google",
+                      style: TextStyle(fontSize: 18),
+                    ),
                     style: OutlinedButton.styleFrom(
                       backgroundColor: Color(0xFFF8FAF5),
                       foregroundColor: Colors.black,
@@ -156,8 +167,10 @@ class _LoginPageState extends State<LoginPage> {
                       style: TextStyle(fontSize: 16, color: Colors.grey[600]),
                     ),
                     TextButton(
-                      onPressed: (){
-                        // go to signup
+                      onPressed: () {
+                        Navigator.of(context).push(
+                          MaterialPageRoute(builder: (_) => const SignupPage()),
+                        );
                       },
                       child: Text(
                         "Sign Up",
@@ -167,9 +180,9 @@ class _LoginPageState extends State<LoginPage> {
                           color: Color(0xFF3F6B45),
                         ),
                       ),
-                    )
+                    ),
                   ],
-                )
+                ),
               ],
             ),
           ),
