@@ -18,9 +18,7 @@ class _SplashScreenState extends State<SplashScreen> {
     super.initState();
     _navigationTimer = Timer(const Duration(seconds: 7), () {
       if (!mounted) return;
-      Navigator.of(
-        context,
-      ).push(MaterialPageRoute(builder: (_) => const SignupPage()));
+      Navigator.of(context,).push(MaterialPageRoute(builder: (_) => const SignupPage()));
     });
   }
 
@@ -32,7 +30,6 @@ class _SplashScreenState extends State<SplashScreen> {
 
   @override
   Widget build(BuildContext context) {
-    String digits = "012846";
 
     return Scaffold(
       backgroundColor: Color(0xFFE9F4E5),
@@ -74,30 +71,124 @@ class _SplashScreenState extends State<SplashScreen> {
             ),
             SizedBox(height: 40),
             Row(
-              mainAxisAlignment: .center,
-              children: [
-                for (int i = 0; i < digits.length; i++)
-                  Container(
-                    width: 40,
-                    height: 48,
-                    margin: .symmetric(horizontal: 4),
-                    alignment: .center,
-                    decoration: BoxDecoration(
-                      color: i == 0 ? Color(0xFF1B5E37) : Colors.white,
-                      borderRadius: BorderRadius.circular(10),
-                      border: Border.all(color: Colors.green[100]!),
-                    ),
-                    child: Text(
-                      digits[i],
-                      style: TextStyle(
-                        fontSize: 22,
-                        fontWeight: FontWeight.bold,
-                        color: i == 0 ? Colors.white : Color(0xFF1B5E37),
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Container(
+                        width: 40,
+                        height: 48,
+                        margin: EdgeInsets.symmetric(horizontal: 4),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: Color(0xFF1B5E37),
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: Colors.green[100]!),
+                        ),
+                        child: Text(
+                          "0",
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white,
+                          ),
+                        ),
                       ),
-                    ),
+                      Container(
+                        width: 40,
+                        height: 48,
+                        margin: EdgeInsets.symmetric(horizontal: 4),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: Colors.white,
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: Colors.green[100]!),
+                        ),
+                        child: Text(
+                          "1",
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Color(0xFF1B5E37),
+                          ),
+                        ),
+                      ),
+                      Container(
+                        width: 40,
+                        height: 48,
+                        margin: EdgeInsets.symmetric(horizontal: 4),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: Colors.white,
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: Colors.green[100]!),
+                        ),
+                        child: Text(
+                          "2",
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Color(0xFF1B5E37),
+                          ),
+                        ),
+                      ),
+                      Container(
+                        width: 40,
+                        height: 48,
+                        margin: EdgeInsets.symmetric(horizontal: 4),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: Colors.white,
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: Colors.green[100]!),
+                        ),
+                        child: Text(
+                          "8",
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Color(0xFF1B5E37),
+                          ),
+                        ),
+                      ),
+                      Container(
+                        width: 40,
+                        height: 48,
+                        margin: EdgeInsets.symmetric(horizontal: 4),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: Colors.white,
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: Colors.green[100]!),
+                        ),
+                        child: Text(
+                          "4",
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Color(0xFF1B5E37),
+                          ),
+                        ),
+                      ),
+                      Container(
+                        width: 40,
+                        height: 48,
+                        margin: EdgeInsets.symmetric(horizontal: 4),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: Colors.white,
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(color: Colors.green[100]!),
+                        ),
+                        child: Text(
+                          "6",
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Color(0xFF1B5E37),
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-              ],
-            ),
             SizedBox(height: 20),
             Text(
               "GETTING THINGS READY",
