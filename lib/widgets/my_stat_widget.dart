@@ -13,17 +13,17 @@ class MyStatWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Expanded(
-        child: Padding(
-          padding: .only(left: 12),
-          child: Column(
-            crossAxisAlignment: .start,
-            children: [
-              Text(label, style: TextStyle(fontSize: 13, color: Colors.white70),),
-              SizedBox(height: 4),
-              Text(value, style: TextStyle(fontSize: 18, color: Colors.white),),
-            ],
-          ),
+      child: Padding(
+        padding: .only(left: 12),
+        child: Column(
+          crossAxisAlignment: .start,
+          children: [
+            Text(label, style: TextStyle(fontSize: 13, color: Colors.white70),),
+            SizedBox(height: 4),
+            Text(value, style: TextStyle(fontSize: 18, color: Colors.white),),
+          ],
         ),
+      ),
     );
   }
 }

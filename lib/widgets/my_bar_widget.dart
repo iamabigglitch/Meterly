@@ -14,14 +14,14 @@ class MyBarWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     //expanded so all bars share the row width equally
     return Expanded(
-        child: Container(
-          height: height,
-          margin: .symmetric(horizontal: 2.5),
-          decoration: BoxDecoration(
-            color: color,
-            borderRadius: BorderRadius.circular(10),
-          ),
+      child: Container(
+        height: height,
+        margin: .symmetric(horizontal: 2.5),
+        decoration: BoxDecoration(
+          color: color,
+          borderRadius: BorderRadius.circular(10),
         ),
+      ),
     );
   }
 }
