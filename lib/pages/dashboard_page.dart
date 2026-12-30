@@ -34,7 +34,7 @@ class _DashboardPageState extends State<DashboardPage> {
         width: 72,
         child: FloatingActionButton(onPressed: () {
           //todo: open camera to scan meter
-},
+        },
           backgroundColor: Color(0xFF43603E),
           shape: CircleBorder(),
           child: Icon(
@@ -45,30 +45,30 @@ class _DashboardPageState extends State<DashboardPage> {
         ),
       ),
       bottomNavigationBar: BottomNavigationBar(
-          type: BottomNavigationBarType.fixed,
-          items: const[
-            BottomNavigationBarItem(
-              icon: Icon(Icons.home_outlined),
-              activeIcon: Icon(Icons.home),
-              label: 'Home',
-            ),
-            BottomNavigationBarItem(
+        type: BottomNavigationBarType.fixed,
+        items: const[
+          BottomNavigationBarItem(
+            icon: Icon(Icons.home_outlined),
+            activeIcon: Icon(Icons.home),
+            label: 'Home',
+          ),
+          BottomNavigationBarItem(
             icon: Icon(Icons.bar_chart_rounded),
             label: 'Usage',
-            ),
-            BottomNavigationBarItem(
-              icon: SizedBox(height: 24),
-              label: '',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.lightbulb_outline),
-              label: 'Insights',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.account_circle_outlined),
-              label: 'Profile',
-            ),
-          ],
+          ),
+          BottomNavigationBarItem(
+            icon: SizedBox(height: 24),
+            label: '',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.lightbulb_outline),
+            label: 'Insights',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.account_circle_outlined),
+            label: 'Profile',
+          ),
+        ],
         backgroundColor: Color(0xFFFDF3F3),
         selectedItemColor: Color(0xFF425F3E),
         unselectedItemColor: Colors.grey,
