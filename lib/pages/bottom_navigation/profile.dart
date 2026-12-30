@@ -7,7 +7,6 @@ class Profile extends StatelessWidget {
   Widget build(BuildContext context) {
     return SizedBox.expand(
       child: Center(
-
       ),
     );
   }
